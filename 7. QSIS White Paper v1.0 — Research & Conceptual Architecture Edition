@@ -1,0 +1,154 @@
+Quantum Solar Internet System (QSIS)
+
+A Hybrid Earth–Orbit Architecture for Solar-Powered, Quantum-Secured Edge Computing
+
+White Paper Outline — Research Edition v1.0
+
+⸻
+
+1. Executive Summary
+   •   Motivation: energy, security, and scalability pressures from AI and global data growth
+   •   Why orbital compute is being reconsidered
+   •   Limitations of hyperscale “AI in space” narratives
+   •   QSIS as a hybrid, systems-engineering alternative
+   •   Scope and boundaries of the paper
+
+⸻
+
+2. Background & Context
+
+2.1 Growth of AI Compute and Energy Demand
+   •   Trends in AI workload scaling
+   •   Cooling and grid stress on Earth
+   •   Sustainability challenges
+
+2.2 Space-Based Computing: Current State
+   •   Existing orbital compute demonstrations
+   •   Smart satellites and edge inference
+   •   What is proven vs speculative
+
+⸻
+
+3. Problem Statement
+   •   Why centralized Earth data centers alone are insufficient
+   •   Why hyperscale orbital data centers are unrealistic today
+   •   Physical constraints:
+      •   Thermal dissipation
+      •   Radiation exposure
+      •   Launch and servicing economics
+   •   Need for a hybrid architectural rethink
+
+⸻
+
+4. QSIS Design Philosophy
+   •   Systems integration over technological replacement
+   •   “Edge first, aggregate later” doctrine
+   •   Respecting physical laws and economic realities
+   •   Security as a foundational layer, not an add-on
+
+⸻
+
+5. QSIS High-Level Architecture
+
+5.1 Hybrid Earth–Orbit Model
+   •   Division of labor between Earth and space
+   •   Functional boundaries
+
+5.2 Layered System Overview
+   •   Quantum-inspired communication layer
+   •   Satellite & ground infrastructure layer
+   •   Energy & sustainability layer
+
+(Reference architecture diagram here)
+
+⸻
+
+6. Solar-Powered Orbital Edge Computing
+
+6.1 Solar Energy Availability in Orbit
+   •   Orbital solar exposure characteristics
+   •   Power density constraints
+
+6.2 Energy Management Strategy
+   •   Energy-aware workload scheduling
+   •   Storage, buffering, and duty cycling
+
+6.3 Why Edge Compute Fits Space
+   •   Preprocessing vs training
+   •   Latency, bandwidth, and resilience benefits
+
+⸻
+
+7. Quantum-Secured Communication Framework
+
+7.1 Security Threat Landscape
+   •   Future cryptographic risks
+   •   Satellite interception and tampering
+
+7.2 Quantum Key Distribution (Research Scope)
+   •   Feasible use cases
+   •   Practical limitations
+
+7.3 Post-Quantum Cryptography Integration
+   •   Standards alignment
+   •   Hybrid security models
+
+⸻
+
+8. Infrastructure & Deployment Model
+
+8.1 Satellite Node Design
+   •   Radiation tolerance
+   •   Redundancy and fault isolation
+
+8.2 Ground Stations & Network Operations
+   •   Earth-based aggregation
+   •   Monitoring and orchestration
+
+8.3 Incremental Scaling Strategy
+   •   Small-node deployment
+   •   Validation before expansion
+
+⸻
+
+9. Comparison: QSIS vs Hyperscale Space AI
+   •   Compute density
+   •   Cooling feasibility
+   •   Economic scalability
+   •   Maintainability
+   •   Risk profile
+
+(Include comparison table or infographic)
+
+⸻
+
+10. Limitations & Assumptions
+   •   What QSIS does not attempt
+   •   Open research challenges:
+      •   Thermal efficiency
+      •   Radiation hardening
+      •   Cost reduction timelines
+   •   Dependency on broader launch and servicing ecosystem
+
+⸻
+
+11. Ethical, Environmental, and Policy Considerations
+   •   Space debris and orbital sustainability
+   •   Energy equity and access
+   •   Security governance and misuse prevention
+   •   International cooperation implications
+
+⸻
+
+12. Future Research Directions
+   •   Advances in photovoltaic materials
+   •   On-orbit servicing and repair
+   •   Quantum networking maturity
+   •   AI-driven infrastructure optimization
+
+⸻
+
+13. Conclusion
+   •   Reframing space compute as a complement, not a replacement
+   •   QSIS as a realistic, long-term architectural path
+   •   Importance of disciplined, responsible innovation
