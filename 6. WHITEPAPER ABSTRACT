@@ -1,0 +1,24 @@
+Quantum Solar Internet System (QSIS)
+
+A Hybrid Earth–Orbit Architecture for Solar-Powered, Quantum-Secured Edge Computing
+
+White-Paper Abstract
+
+The rapid growth of artificial intelligence and global data exchange has intensified pressure on terrestrial energy grids, cooling infrastructure, and centralized data-center architectures. Recent discussions have proposed relocating large-scale AI compute to orbit, leveraging near-continuous solar exposure and the space environment. While compelling in theory, hyperscale orbital computing faces fundamental constraints in thermal dissipation, radiation tolerance, launch economics, and system maintainability.
+
+This paper introduces the Quantum Solar Internet System (QSIS) as an alternative and complementary architectural paradigm. Rather than positioning space as a replacement for terrestrial data centers, QSIS proposes a hybrid Earth–orbit model in which space-based assets function as solar-powered, quantum-secured edge compute nodes, optimized for preprocessing, filtering, resilience, and bandwidth reduction prior to Earth downlink.
+
+QSIS integrates three core layers:
+(1) Quantum-inspired security and communication, including quantum key distribution research and post-quantum cryptography;
+(2) Satellite and ground infrastructure, designed as distributed, fault-tolerant edge nodes rather than centralized orbital clusters; and
+(3) Energy-positive operation, leveraging advanced photovoltaic systems and intelligent energy management to minimize operational load on terrestrial grids.
+
+By constraining orbital compute to tasks well-matched to the space environment—such as real-time sensing, early AI inference, and secure data routing—QSIS aligns system design with known physical, economic, and engineering limits. Dense AI training, large-scale model aggregation, and hyperscale compute remain Earth-based, where cooling efficiency, maintainability, and scalability are superior.
+
+QSIS is presented as a research and conceptual framework, not a deployed network. Its purpose is to inform future infrastructure design by demonstrating how solar-driven orbital edge computing, combined with quantum-secure communication, can enhance global connectivity while maintaining scientific realism and long-term sustainability.
+
+⸻
+
+Keywords
+
+Quantum-secured communication · Space edge computing · Solar-powered infrastructure · Hybrid Earth–orbit systems · Sustainable AI · Post-quantum security
